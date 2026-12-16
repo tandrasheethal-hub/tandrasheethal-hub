@@ -75,7 +75,7 @@ Volunteered in a social internship conducted in coordination with Swecha.
 
 Email: tandrasheethal@gmail.com
 
-GitHub:https://github.com/tandrasheethal-hub/tandrasheethal-hub/edit/main/README.md
+GitHub:https://github.com/tandrasheethal-hub
 
 ⭐ "Continuous learning is the key to continuous growth."
 Thanks for visiting my profile! 😊
